@@ -17,8 +17,9 @@ Ve a [Releases](https://github.com/Knife105/DayliLife-Launcher-Releases/releases
 - Eliges la carpeta de tu GTA San Andreas. Tiene que ser la versión 1.0: si tienes la de Steam o la del Rockstar
   Launcher, te explica cómo bajarla con una herramienta gratuita que usas tú sobre tu propia copia.
 - Si te falta SA-MP, descarga su instalador oficial y lo abre. El cliente de open.mp se descarga de open.mp.
-- Revisa la carpeta del juego (CLEO, SAMPFUNCS, s0beit y similares no están permitidos; ENB/ReShade, texturas,
-  modelos y arreglos conocidos sí) y te conecta al servidor con tu nombre.
+- Revisa la carpeta del juego y te conecta al servidor con tu nombre. ENB/ReShade, texturas, modelos y arreglos
+  conocidos están permitidos. CLEO, MoonLoader y SAMPFUNCS solo valen con los mods del apartado **Mods** o los que
+  apruebe el staff. Las trampas, como s0beit, no están permitidas.
 
 DayliLife no reparte archivos de Rockstar Games: necesitas tu propia copia del juego.
 
